@@ -6,7 +6,7 @@ RSpec.describe JitComposerWarning::AnalyzeController do
 
   before { enable_current_plugin }
 
-  describe "POST /jit-composer-warning/analyze" do
+  describe "#analyze" do
     context "when user is not logged in" do
       before do
         SiteSetting.jit_composer_warning_enabled = true
